@@ -3,5 +3,17 @@
   "extends": [
     "config:recommended",
     "helpers:pinGitHubActionDigests"
+  ],
+  "packageRules": [
+    {
+      "matchPackageNames": [
+        "agp",
+        "com.android.application",
+        "com.android.application:com.android.application.gradle.plugin",
+        "com.android.library",
+        "com.android.library:com.android.library.gradle.plugin"
+      ],
+      "enabled": false
+    }
   ]
 }
