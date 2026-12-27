@@ -3,8 +3,8 @@ package net.matsudamper.shareoutside.bluebird
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.remember
-import androidx.core.view.WindowCompat
 import net.matsudamper.shareoutside.bluebird.compose.HelpScreenUiState
 import net.matsudamper.shareoutside.bluebird.compose.MainNavigationScreen
 import net.matsudamper.shareoutside.bluebird.compose.MainNavigationScreenUiState
@@ -12,8 +12,8 @@ import net.matsudamper.shareoutside.bluebird.compose.MainNavigationScreenUiState
 
 public class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
         super.onCreate(savedInstanceState)
-        WindowCompat.setDecorFitsSystemWindows(window, false)
 
         setContent {
             MainNavigationScreen(

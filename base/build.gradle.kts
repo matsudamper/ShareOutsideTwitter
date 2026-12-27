@@ -9,7 +9,11 @@ plugins {
 android {
     namespace = "net.matsudamper.shareoutside.bluebird.base"
 
-    compileSdk = libs.versions.androidCompileSdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.androidCompileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.androidCompileSdkMinor.get().toInt()
+        }
+    }
     defaultConfig {
         minSdk = libs.versions.androidMinSdk.get().toInt()
 
@@ -29,11 +33,6 @@ android {
     }
     buildTypes {
         release {
-            isMinifyEnabled = true
-            proguardFiles(
-                getDefaultProguardFile("proguard-android-optimize.txt"),
-                "proguard-rules.pro",
-            )
             buildValues(
                 adMobIdShare = System.getenv("ADMOB_ID_SHARE").orEmpty(),
             )
@@ -45,8 +44,8 @@ android {
         }
     }
     compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
+        sourceCompatibility = JavaVersion.VERSION_21
+        targetCompatibility = JavaVersion.VERSION_21
     }
     buildFeatures {
         buildConfig = true
