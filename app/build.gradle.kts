@@ -14,7 +14,11 @@ plugins {
 
 android {
     namespace = "net.matsudamper.shareoutside.bluebird"
-    compileSdk = libs.versions.androidCompileSdk.get().toInt()
+    compileSdk {
+        version = release(libs.versions.androidCompileSdk.get().toInt()) {
+            minorApiLevel = libs.versions.androidCompileSdkMinor.get().toInt()
+        }
+    }
 
     signingConfigs {
         create("release") {
