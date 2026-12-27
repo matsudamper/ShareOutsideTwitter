@@ -245,7 +245,7 @@ private fun ThisAppHelp(modifier: Modifier = Modifier) {
             val text = when (index) {
                 0 -> "このアプリの設定を開き、「デフォルトで開く」を開きます。"
                 1 -> "「リンクを追加」を押します。"
-                2 -> "サポートされているリンクから「twitter.com」を選びます。"
+                2 -> "サポートされているリンクから「twitter.com」と「x.com」を選びます。"
                 else -> throw IllegalStateException()
             }
             Text(

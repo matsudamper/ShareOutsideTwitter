@@ -49,9 +49,12 @@
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
 
-                <data
-                    android:host="twitter.com"
-                    android:scheme="https" />
+                <data android:scheme="https" />
+                <data android:host="twitter.com" />
+                <data android:host="x.com" />
+                <data android:path="/intent/tweet" />
+                <data android:path="/intent/post" />
+                <data android:path="/share" />
             </intent-filter>
         </activity>
     </application>
