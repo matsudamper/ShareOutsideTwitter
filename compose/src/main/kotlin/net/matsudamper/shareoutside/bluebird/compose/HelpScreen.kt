@@ -36,7 +36,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.launch
-import coil.compose.rememberAsyncImagePainter
+import coil3.compose.rememberAsyncImagePainter
 import net.matsudamper.shareoutside.bluebird.compose.lib.Indicator
 import net.matsudamper.shareoutside.bluebird.compose.lib.TabLayout
 import net.matsudamper.shareoutside.bluebird.compose.lib.Visibility
