@@ -69,7 +69,7 @@ public class ShareActivityViewModel : ViewModel() {
             val url = URL(dataString)
             val params = getParams(url)
             when (url.path) {
-                "/intent/tweet" -> {
+                "/intent/tweet", "/intent/post" -> {
                     listOfNotNull(
                         params["text"],
                         params["url"],
